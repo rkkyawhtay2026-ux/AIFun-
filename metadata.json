@@ -1,0 +1,7 @@
+{
+  "name": "KOkyawgyi Ai",
+  "description": "A powerful React application that generates Myanmar movie recap scripts from audio files and provides real-time voice interaction using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
